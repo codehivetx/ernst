@@ -20,7 +20,10 @@
   },
   "homepage": "https://github.com/codehivetx/ernst#readme",
   "dependencies": {
-    "serialport": "^11.0.1"
+    "serialport": "^13.0.0"
   },
-  "private": false
+  "private": false,
+  "allowScripts": {
+    "@serialport/bindings-cpp@13.0.0": true
+  }
 }
