@@ -20,6 +20,7 @@
   },
   "homepage": "https://github.com/codehivetx/ernst#readme",
   "dependencies": {
+    "node-pty": "^1.1.0",
     "serialport": "^13.0.0"
   },
   "private": false,

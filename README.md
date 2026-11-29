@@ -39,6 +39,8 @@ create `config.json`
 }
 ```
 
+also use ` "saltPty": true` if you need a pty such as a docker command
+
 ## License
 
 Copyright (c) 2023-2024 Code Hive Tx, LLC
